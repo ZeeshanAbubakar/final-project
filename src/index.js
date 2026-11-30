@@ -24,5 +24,5 @@ root.render(
 
 // If you want to start measuring performance in your app, pass a function
 // to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://share.google/yAvwg0V4TLBXzpPR8
+// or send to an analytics endpoint. Learn more: https://share.google/sq1gU8Cl4P8UDfN6A
 reportWebVitals();
